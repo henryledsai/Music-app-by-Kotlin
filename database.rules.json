@@ -1,0 +1,36 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "artist": { ".read": "auth != null" },
+    "category": { ".read": "auth != null" },
+    "songs": {
+      ".read": "auth != null",
+      ".indexOn": ["categoryId","artistId","count"],
+      "$track": {
+        "count": {
+          ".write": "auth != null && data.exists() && newData.isNumber() && newData.val() == data.val() + 1"
+        },
+        "favorite": {
+          "$uid": {
+            ".write": "auth != null && auth.uid == $uid && root.child('songs').child($track).child('title').exists()",
+            ".validate": "newData.hasChildren(['id'])",
+            "id": { ".validate": "newData.val() == 1" },
+            "$other": { ".validate": false }
+          }
+        }
+      }
+    },
+    "feedback": {
+      "$entry": {
+        ".write": "auth != null && !data.exists() && newData.exists()",
+        ".validate": "newData.hasChildren(['name','comment'])",
+        "name": { ".validate": "newData.isString() && newData.val().length <= 100" },
+        "comment": { ".validate": "newData.isString() && newData.val().length <= 1500" },
+        "phone": { ".validate": "newData.isString() && newData.val().length <= 30" },
+        "email": { ".validate": "newData.isString() && newData.val().length <= 254" },
+        "$other": { ".validate": false }
+      }
+    }
+  }
+}

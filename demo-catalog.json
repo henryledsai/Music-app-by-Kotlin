@@ -1,0 +1,51 @@
+{
+  "category": {
+    "1": {
+      "id": 1,
+      "name": "Electronic",
+      "image": "https://raw.githubusercontent.com/henryledsai/Music-app-by-Kotlin/main/MusicProKotlin/app/src/main/res/drawable/img_splash.png"
+    }
+  },
+  "artist": {
+    "1": {
+      "id": 1,
+      "name": "H Music",
+      "image": "https://raw.githubusercontent.com/henryledsai/Music-app-by-Kotlin/main/MusicProKotlin/app/src/main/res/drawable/img_splash.png"
+    }
+  },
+  "songs": {
+    "1": {
+      "id": 1,
+      "title": "First light",
+      "artistId": 1,
+      "artist": "H Music",
+      "categoryId": 1,
+      "featured": true,
+      "count": 0,
+      "image": "https://raw.githubusercontent.com/henryledsai/Music-app-by-Kotlin/main/MusicProKotlin/app/src/main/res/drawable/img_splash.png",
+      "url": "https://raw.githubusercontent.com/henryledsai/Music-app-by-Kotlin/main/MusicProKotlin/app/src/main/res/raw/pulse0.mp3"
+    },
+    "2": {
+      "id": 2,
+      "title": "Warm glass",
+      "artistId": 1,
+      "artist": "H Music",
+      "categoryId": 1,
+      "featured": true,
+      "count": 0,
+      "image": "https://raw.githubusercontent.com/henryledsai/Music-app-by-Kotlin/main/MusicProKotlin/app/src/main/res/drawable/img_splash.png",
+      "url": "https://raw.githubusercontent.com/henryledsai/Music-app-by-Kotlin/main/MusicProKotlin/app/src/main/res/raw/pulse1.mp3"
+    },
+    "3": {
+      "id": 3,
+      "title": "Last train",
+      "artistId": 1,
+      "artist": "H Music",
+      "categoryId": 1,
+      "featured": true,
+      "count": 0,
+      "image": "https://raw.githubusercontent.com/henryledsai/Music-app-by-Kotlin/main/MusicProKotlin/app/src/main/res/drawable/img_splash.png",
+      "url": "https://raw.githubusercontent.com/henryledsai/Music-app-by-Kotlin/main/MusicProKotlin/app/src/main/res/raw/pulse2.mp3"
+    }
+  }
+}
